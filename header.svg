@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="170" viewBox="0 0 800 170">
+  <rect width="800" height="170" rx="14" fill="#0a0c10"/>
+  <circle cx="26" cy="24" r="6" fill="#ff5f57"/>
+  <circle cx="46" cy="24" r="6" fill="#febc2e"/>
+  <circle cx="66" cy="24" r="6" fill="#28c840"/>
+
+  <defs>
+    <clipPath id="typed">
+      <rect x="206.2" y="60" height="70" width="0">
+        <animate attributeName="width" dur="7.0s" repeatCount="indefinite" calcMode="discrete"
+                 keyTimes="0.0;0.0171;0.0343;0.0514;0.0686;0.0857;0.1029;0.12;0.1371;0.1543;0.1714;0.1886;0.2057;0.2229;0.24;0.2571;0.2743;0.2914;0.3086;0.3257;0.3429;1" values="0.0;20.4;40.8;61.2;81.6;102.0;122.4;142.8;163.2;183.6;204.0;224.4;244.8;265.2;285.6;306.0;326.4;346.8;367.2;387.6;408.0;408.0"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <g font-family="Consolas, 'Cascadia Mono', 'Menlo', 'Courier New', monospace" font-size="34">
+    <text x="165.4" y="112" fill="#2ea043">$</text>
+    <text x="206.2" y="112" fill="#39d353" textLength="408.0" lengthAdjust="spacingAndGlyphs"
+          clip-path="url(#typed)">Hi, this is raqanova</text>
+  </g>
+
+  <rect x="206.2" y="84.8" width="11.2" height="32.3" fill="#39d353">
+    <animate attributeName="x" dur="7.0s" repeatCount="indefinite" calcMode="discrete"
+             keyTimes="0.0;0.0171;0.0343;0.0514;0.0686;0.0857;0.1029;0.12;0.1371;0.1543;0.1714;0.1886;0.2057;0.2229;0.24;0.2571;0.2743;0.2914;0.3086;0.3257;0.3429;1" values="206.2;226.6;247.0;267.4;287.8;308.2;328.6;349.0;369.4;389.8;410.2;430.6;451.0;471.4;491.8;512.2;532.6;553.0;573.4;593.8;614.2;614.2"/>
+    <animate attributeName="opacity" dur="1s" repeatCount="indefinite" calcMode="discrete"
+             keyTimes="0;0.5" values="1;0"/>
+  </rect>
+</svg>
